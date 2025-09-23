@@ -6,7 +6,7 @@
 ## User Personas
 
 ## User (Student)
-In Study Buddy, users are students or professionals who want to improve their focus, manage study sessions, and collaborate with others. Users can register on the platform, manage their personal information, and securely log in to track their progress. They can create personal notes, start solo study sessions with timers, and create or join study rooms.
+In Study Buddy, users are students who want to improve their focus, manage study sessions, and collaborate with others. Users can register on the platform, manage their personal information, and securely log in to track their progress. They can create personal notes, start solo study sessions with timers, and create or join study rooms.
 
 ## Administrator 
 Administrators oversee the Study Buddy platform to maintain a safe and productive environment. They can manage users by deleting or restricting accounts that violate community rules. They also have the ability to moderate notes and rooms, removing inappropriate content or shutting down disruptive sessions. Admins can further enrich the platform by creating milestones and badges, which reward users for achievements.
