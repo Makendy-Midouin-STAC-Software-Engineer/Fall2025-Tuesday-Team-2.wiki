@@ -16,11 +16,11 @@ Administrators oversee the Study Buddy platform to maintain a safe and productiv
 Users can register on our website by providing a username and password. They can reset their accounts if they forget the password. They can log in to our website with the accounts they created. They can also edit their profile and add extra security. 
 
 
-As a student I want to log in into my account so that I can access my profile and my data
-As a student I want to create an account so that I could use the features of the website
-As a student I want to be able to reset my password So that I can keep my account safe
-As a Student I want to be able to change my personal information so that I can have the best experience as a user.
-As a student I want to log out of my account so that I can keep my information secure
+* As a student I want to log in into my account so that I can access my profile and my data
+* As a student I want to create an account so that I could use the features of the website
+* As a student I want to be able to reset my password So that I can keep my account safe
+* As a Student I want to be able to change my personal information so that I can have the best experience as a user.
+* As a student I want to log out of my account so that I can keep my information secure
 
 
 
