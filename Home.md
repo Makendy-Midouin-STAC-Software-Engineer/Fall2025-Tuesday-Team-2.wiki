@@ -30,12 +30,22 @@ Users can register on our website by providing a username and password. They can
 ## Epic 2:  Notes/Rooms Creations
 
 Users can create and manage personal study notes, as well as create and manage collaborative study rooms.
+* As a student, I want to create personal notes so that I can organize my study material.
+* As a student, I want to edit and delete my notes so that my notes stay accurate.
+* As a student, I want to delete my notes so that I can remove outdated content.
+* As a student, I want to create a study room so that I can collaborate with classmates.
+* As a student, I want to receive room notifications so that I know when someone joins or posts.
+
 
 
 
 ##  Epic 3: manage room features
 
 Users can access a private room under invitation, users can access public rooms. Users can share an invitation if creating a private study room.
+* As a student, I want to be able to join a private room so that I can study with my friends 
+* As a student, I want to be able to join a public room so that I can study with other people. 
+* As a student, I want room notifications so I know when someone joins or posts.
+
 
 ## Epic 4: manage users
 
