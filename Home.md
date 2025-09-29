@@ -17,13 +17,14 @@ Users can register on our website by providing a username and password. They can
 
 
 * As a student I want to log in into my account so that I can access my profile and my data
+
 * As a student I want to create an account so that I could use the features of the website
+
 * As a student I want to be able to reset my password So that I can keep my account safe
+
 * As a Student I want to be able to change my personal information so that I can have the best experience as a user.
+
 * As a student I want to log out of my account so that I can keep my information secure
-
-
-
 
 
 ## Epic 2:  Notes/Rooms Creations
