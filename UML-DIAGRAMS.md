@@ -12,7 +12,7 @@
 
 
 
-##CREATE NOTE
+## CREATE NOTE
 
 <img width="401" height="228" alt="create note epic 2" src="https://github.com/user-attachments/assets/a04739d5-717e-4234-9d51-257e33d2e28e" />
 
@@ -21,7 +21,7 @@
 
 
 
-##EDIT AND DELETE NOTES
+## EDIT AND DELETE NOTES
 
 <img width="356" height="367" alt="edit and delete note epic2" src="https://github.com/user-attachments/assets/6afc39a8-a52e-41d6-92e8-f9d11be31dd9" />
 
