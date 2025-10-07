@@ -50,7 +50,9 @@ Users can access a private room under invitation, users can access public rooms.
 ## Epic 4: manage users
 
 The administrator can manage users profiles by deleting/blocking users. 
-To make sure everyone has a real profile with the scope designed for the application. To keep the platform safe from users with bad behavior/intentions. 
+To make sure everyone has a real profile with the scope designed for the application. To keep the platform safe from users with bad behavior/intentions.
+* As an administrator I want to be able to delete user accounts so that I can remove users who violate community guidelines or no longer belong on the platform
+* As an administrator I want to block users who show inappropriate behavior so that I can prevent them from accessing or disrupting the platform while preserving their data for review
 
 ## Epic 5: moderate notes/rooms
 
